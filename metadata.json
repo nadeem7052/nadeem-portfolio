@@ -1,0 +1,6 @@
+{
+  "name": "Nadeem Portfolio",
+  "description": "Premium personal portfolio for Nadeem, featuring modern design and animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
